@@ -1,138 +1,35 @@
-# Hi there 👋, I'm **Hassan Shah**
+<div align="center">
 
-### Full-Stack Developer | AI Enthusiast | UI/UX Designer
+<a href="https://itxhassandevxx.vercel.app/" title="Visit Hassan's portfolio"><img src="./assets/hero.svg?v=1" width="100%" alt="Syed Hassan Hussain Shah — full-stack developer, AI enthusiast, and UI/UX designer"></a>
+<a href="https://itxhassandevxx.vercel.app/" title="Learn more about Hassan"><img src="./assets/about.svg?v=1" width="100%" alt="What Hassan builds: full-stack web apps, AI-powered features, UI/UX design, and problem solving"></a>
+<a href="https://github.com/SyedHasanHussainShah" title="Visit Hassan's GitHub profile"><img src="./assets/id-dashboard.svg?v=1" width="100%" alt="Hassan's developer ID, GitHub ID 165957231, and current focus"></a>
+<a href="https://github.com/SyedHasanHussainShah?tab=repositories" title="Explore Hassan's repositories"><img src="./assets/stack.svg?v=1" width="100%" alt="Technologies Hassan ships with across frontend, backend, databases, AI, and design"></a>
+<h2>Connect</h2>
 
-I’m a **Full-Stack Developer** who enjoys building modern, scalable, and user-friendly web applications. I work across the stack — from creating polished **React and Next.js interfaces** to developing backend APIs, working with databases, and integrating **AI-powered features and automation**.
-
-I also have a strong foundation in **C++ and Data Structures & Algorithms (DSA)**, which helps me approach problems with efficient logic and practical solutions. Alongside development, I enjoy designing clean and intuitive **UI/UX experiences**.
-
----
-
-## 🧰 Tech Stack
-
-### 🌐 Frontend
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-### ⚙️ Backend & APIs
+<a href="https://itxhassandevxx.vercel.app/" title="Visit Hassan's portfolio"><img src="./assets/contact-portfolio.svg?v=1" width="100%" alt="Portfolio — itxhassandevxx.vercel.app"></a>
+<a href="https://www.linkedin.com/in/syed-hassan-hussain-shah-a3351b2b5" title="Connect with Hassan on LinkedIn"><img src="./assets/contact-linkedin.svg?v=1" width="100%" alt="LinkedIn — Syed Hassan Hussain Shah"></a>
+<a href="https://github.com/SyedHasanHussainShah" title="Visit Hassan's GitHub profile"><img src="./assets/contact-github.svg?v=1" width="100%" alt="GitHub — @SyedHasanHussainShah"></a>
+<a href="mailto:hasan347484@gmail.com" title="Email Hassan"><img src="./assets/contact-email.svg?v=1" width="100%" alt="Email — hasan347484@gmail.com"></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <a href="https://itxhassandevxx.vercel.app/">Portfolio</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/syed-hassan-hussain-shah-a3351b2b5">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://github.com/SyedHasanHussainShah">GitHub</a> &nbsp;|&nbsp;
+  <a href="mailto:hasan347484@gmail.com">Email</a>
 </p>
 
-### 🗄️ Databases & Storage
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" />
-</p>
+<div align="center">
 
-### 🤖 AI & Automation
+<a href="https://github.com/SyedHasanHussainShah?tab=repositories" title="Explore Hassan's projects"><img src="./assets/projects.svg?v=1" width="100%" alt="Selected projects including DocForge, Nexcruit, SocialSight, and more"></a>
 
-<p>
-  <img src="https://img.shields.io/badge/AI%20Integration-412991?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%20Automation-FF6F00?style=for-the-badge" />
-</p>
+<strong>DocForge</strong> &nbsp;·&nbsp;
+<strong>Nexcruit</strong> &nbsp;·&nbsp;
+<a href="https://socialsight-mu.vercel.app/"><strong>SocialSight</strong></a> &nbsp;·&nbsp;
+<a href="https://github.com/SyedHasanHussainShah/Restaurant-Management-System"><strong>Restaurant Management System</strong></a> &nbsp;·&nbsp;
+<a href="https://github.com/SyedHasanHussainShah/PDC-Dashboard"><strong>PDC Dashboard</strong></a> &nbsp;·&nbsp;
+<a href="https://github.com/SyedHasanHussainShah/Learn-Quran-Online"><strong>Learn Quran Online</strong></a> &nbsp;·&nbsp;
+<a href="https://github.com/SyedHasanHussainShah/SpotifyC"><strong>SpotifyC</strong></a>
 
-* AI-powered application development
-* LLM integrations
-* AI automation workflows
-* AI-based document processing
-* Intelligent interview and assessment systems
-
-### 💻 Programming & Problem Solving
-
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Problem Solving
-* API Development
-* Full-Stack Application Architecture
-
-### 🎨 UI/UX & Design
-
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/FigJam-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-* UI/UX Design
-* Responsive Web Design
-* Design Systems
-* Wireframing & Prototyping
-* User-Centered Interfaces
-
-### 🛠️ Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 📄 DocForge
-
-An AI-powered document editor and formatter designed to help university students create properly formatted academic documents.
-
-**Tech:** Next.js, React, TypeScript, Tailwind CSS, Node.js, Sanity, NextAuth.js, TipTap
-
-### 🤖 Nexcruit
-
-An AI-powered recruitment and interview platform that helps organizations evaluate candidates while providing personalized feedback, skill-gap analysis, and market insights.
-
-**Tech:** Next.js, React, TypeScript, FastAPI, Python, PostgreSQL, AI/LLMs, WebSockets
-
----
-
-## 🌱 Currently Learning
-
-* 🚀 Advanced JavaScript & Frontend Architecture
-* ☕ Java & Spring Boot
-* 🤖 AI, LLMs & AI Automation
-* 📱 React Native
-* ⚙️ Advanced DSA & Problem Solving
-* 🏗️ Scalable Full-Stack Architecture
-
----
-
-## 📫 Connect With Me
-
-* **Email:** [hasan347484@gmail.com](mailto:hasan347484@gmail.com)
-* **LinkedIn:** https://www.linkedin.com/in/syed-hassan-hussain-shah-a3351b2b5
-* **Portfolio:** https://itxhassandevxx.vercel.app/
-* **GitHub:** https://github.com/SyedHasanHussainShah
-
----
-
-## 💬 Fun Fact
-
-I enjoy turning ideas into **clean, modern, and functional applications**. Whether it’s designing intuitive interfaces, building full-stack systems, solving problems with DSA, or integrating AI into real-world products, I’m always exploring new technologies and improving my skills.
-
-> **Code. Build. Learn. Improve. 🚀**
+</div>

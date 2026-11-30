@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 632" width="1000" height="632" role="img" aria-label="Syed Hassan Hussain Shah tech stack">
+<title>Syed Hassan Hussain Shah tech stack</title><desc>Technologies Syed Hassan Hussain Shah ships with across frontend, backend, databases, AI, programming, and design.</desc>
+<defs>
+<linearGradient id="topGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#0F766E" opacity="0.35"/></pattern>
+</defs>
+<style>
+.big{font-family:'Arial Black',Impact,Arial,sans-serif;font-weight:900;letter-spacing:1px}
+.mono{font-family:'Courier New',monospace}
+.sans{font-family:Verdana,Geneva,Arial,sans-serif}
+</style>
+<rect x="1" y="1" width="998" height="630" rx="24" fill="#04211E" stroke="#0F766E" stroke-opacity="0.5"/>
+<rect x="1" y="1" width="998" height="630" rx="24" fill="url(#dots)"/>
+<rect x="24" y="1" width="952" height="6" rx="3" fill="url(#topGrad)"/>
+<text x="48" y="62" class="mono" font-size="13" letter-spacing="3" fill="#A7F3D0">/ 04  TECH STACK</text>
+<text x="48" y="102" class="big" font-size="34" fill="#ECFDF5">Technologies I <tspan fill="#2DD4BF">ship</tspan> <tspan fill="#FBBF24">with</tspan></text>
+<text x="48" y="148" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">Frontend</text>
+<rect x="48" y="160" width="61" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="78" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">HTML5</text>
+<rect x="119" y="160" width="54" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="146" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">CSS3</text>
+<rect x="183" y="160" width="99" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="232" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">JavaScript</text>
+<rect x="292" y="160" width="99" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="341" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">TypeScript</text>
+<rect x="401" y="160" width="61" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="431" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">React</text>
+<rect x="472" y="160" width="76" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="510" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Next.js</text>
+<rect x="558" y="160" width="114" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="615" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Tailwind CSS</text>
+<rect x="682" y="160" width="91" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="727" y="179" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Bootstrap</text>
+<text x="48" y="228" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">Backend &amp; APIs</text>
+<rect x="48" y="240" width="76" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="86" y="259" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Node.js</text>
+<rect x="134" y="240" width="99" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="183" y="259" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Express.js</text>
+<rect x="243" y="240" width="76" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="281" y="259" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">FastAPI</text>
+<rect x="329" y="240" width="54" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="356" y="259" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Java</text>
+<rect x="393" y="240" width="106" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="446" y="259" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Spring Boot</text>
+<text x="48" y="308" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">Databases &amp; Storage</text>
+<rect x="48" y="320" width="76" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="86" y="339" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">MongoDB</text>
+<rect x="134" y="320" width="99" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="183" y="339" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">PostgreSQL</text>
+<rect x="243" y="320" width="61" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="273" y="339" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">MySQL</text>
+<rect x="314" y="320" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="348" y="339" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Oracle</text>
+<rect x="393" y="320" width="84" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="435" y="339" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Supabase</text>
+<text x="48" y="388" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">AI &amp; Automation</text>
+<rect x="48" y="400" width="129" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="112" y="419" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">AI Integration</text>
+<rect x="187" y="400" width="46" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="210" y="419" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">LLM</text>
+<rect x="243" y="400" width="121" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="303" y="419" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">AI Automation</text>
+<text x="48" y="468" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">Programming &amp; Problem Solving</text>
+<rect x="48" y="480" width="46" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="71" y="499" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">C++</text>
+<rect x="104" y="480" width="39" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="123" y="499" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">C#</text>
+<rect x="153" y="480" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="187" y="499" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Python</text>
+<rect x="232" y="480" width="46" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="255" y="499" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">DSA</text>
+<rect x="288" y="480" width="46" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="311" y="499" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">OOP</text>
+<text x="48" y="548" class="sans" font-size="15" font-weight="bold" fill="#FBBF24">UI/UX &amp; Tools</text>
+<rect x="48" y="560" width="61" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="78" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Figma</text>
+<rect x="119" y="560" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="153" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">FigJam</text>
+<rect x="198" y="560" width="46" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="221" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Git</text>
+<rect x="254" y="560" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="288" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">GitHub</text>
+<rect x="333" y="560" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="367" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Sanity</text>
+<rect x="412" y="560" width="69" height="28" rx="14" fill="#083A35" stroke="#14B8A6" stroke-opacity="0.7"/>
+<text x="446" y="579" text-anchor="middle" class="mono" font-size="11" fill="#ECFDF5">Sentry</text>
+
+</svg>
