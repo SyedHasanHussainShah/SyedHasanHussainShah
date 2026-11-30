@@ -2,8 +2,8 @@
 
 <a href="https://itxhassandevxx.vercel.app/" title="Visit Hassan's portfolio"><img src="./assets/hero.svg?v=2" width="100%" alt="Syed Hassan Hussain Shah — full-stack developer, AI enthusiast, and UI/UX designer"></a>
 <a href="https://itxhassandevxx.vercel.app/" title="Learn more about Hassan"><img src="./assets/about.svg?v=2" width="100%" alt="What Hassan builds: full-stack web apps, AI-powered features, UI/UX design, and problem solving"></a>
-<a href="https://github.com/SyedHasanHussainShah" title="Visit Hassan's GitHub profile"><img src="./assets/id-dashboard.svg?v=2" width="100%" alt="Hassan's developer ID, GitHub ID 165957231, and current focus"></a>
-<a href="https://github.com/SyedHasanHussainShah?tab=repositories" title="Explore Hassan's repositories"><img src="./assets/stack.svg?v=2" width="100%" alt="Technologies Hassan ships with across frontend, backend, databases, AI, and design"></a>
+<a href="https://github.com/SyedHasanHussainShah" title="Visit Hassan's GitHub profile"><img src="./assets/id-dashboard.svg?v=3" width="100%" alt="Hassan's developer ID, GitHub ID 165957231, and current focus"></a>
+<a href="https://github.com/SyedHasanHussainShah?tab=repositories" title="Explore Hassan's repositories"><img src="./assets/stack.svg?v=3" width="100%" alt="Technologies Hassan ships with across frontend, backend, databases, AI, and design"></a>
 <h2>Connect</h2>
 
 <a href="https://itxhassandevxx.vercel.app/" title="Visit Hassan's portfolio"><img src="./assets/contact-portfolio.svg?v=2" width="100%" alt="Portfolio — itxhassandevxx.vercel.app"></a>
